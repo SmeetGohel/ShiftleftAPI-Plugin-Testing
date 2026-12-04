@@ -21,7 +21,7 @@ jobs:
         run: node sls-runner.js --url "$SLS_URL" --token "$SLS_TOKEN" --pack "$SLS_PACK" --junit results.xml --min-pass-rate 0.9
         env:
           SLS_URL: "https://app.totalshiftleft.ai"
-          SLS_PACK: "60774ede-0b64-4355-a371-5083111bd776"
+          SLS_PACK: "71bdbd70-94a6-48fb-b3dc-916cf7c365bd"
           SLS_TOKEN: ${{ secrets.SLS_TOKEN }}
       - uses: actions/upload-artifact@v4
         if: always()
